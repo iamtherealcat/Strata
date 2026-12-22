@@ -1,0 +1,8 @@
+101 RCDATA "fonts/Strata-Label.ttf"
+102 RCDATA "fonts/Strata-Field.ttf"
+103 RCDATA "fonts/Strata-Heading.ttf"
+104 RCDATA "fonts/Strata-Tiny.ttf"
+105 RCDATA "fonts/Strata-Narrow.ttf"
+111 RCDATA "../src/resources/crystal/day.png"
+112 RCDATA "../src/resources/crystal/night.png"
+113 RCDATA "../src/resources/crystal/shimmer.png"
